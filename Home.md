@@ -61,7 +61,8 @@ Esta línea ya no está sangrada.
 2. Elemento de la lista 2
 3. Elemento de la lista 3
 
-Esto es `código`.
+Esto es <b>`código`</b>.
+<b><Procesos></b>
  Nota
 Cuando escribas el código, ten cuidado de no escribir sin querer una letra con acento grave, como, por ejemplo, à. Esto sucede automáticamente cuando se pulsa el acento antes de una vocal. Para no cometer este error, pulsa la barra espaciadora después de la tecla de acento grave y, luego, escribe la vocal.
 
