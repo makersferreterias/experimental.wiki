@@ -21,7 +21,6 @@ ___Texto en cursiva y negrita___
 ##### Título 5
 ###### Título 6
 
-
 Título 1
 =
 
@@ -89,9 +88,9 @@ A continuación se muestra un [Link](https://ejemplo.com/ "Título opcional del 
 <https://ejemplo.com>
 `https://ejemplo.com`
 
-![Esta es una imagen de ejemplo](https://ejemplo.com/imagen.jpg)
+![Esta es una imagen de ejemplo](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Menu_articulos_por_ubicacion.PNG)
 
-[![Esta es una imagen de ejemplo](https://ejemplo.com/imagen.jpg)](https://ejemplo.com)
+[![Esta es una imagen de ejemplo](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Menu_articulos_por_ubicacion.PNG)](https://ejemplo.com)
 
 |Columna 1|Columna 2|
 |--------|--------|
@@ -102,3 +101,31 @@ Puedes colocar [^1] notas en el pie de página [^2] fácilmente.
 [^1]: Aquí encuentras el texto de la nota al pie de página.
 [^2]: **Las notas de pie de página** pueden *formatearse* también.
 Estas pueden ocupar varias líneas.
+
+Esto es un \*ejemplo con asteriscos\*.
+
+<pre>
+Cuando recordar no pueda,
+¿dónde mi recuerdo irá?
+Una cosa es el recuerdo
+y otra cosa es recordar
+</pre>
+
+
+<pre>
+Fortia
+Elementos
+Compras
+</pre>
+
+
+<pre>
+Fortia
+Elementos
+Compras
+
+
+
+
+</pre>
+
