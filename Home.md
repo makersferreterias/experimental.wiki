@@ -62,6 +62,43 @@ Esta línea ya no está sangrada.
 2. Elemento de la lista 2
 3. Elemento de la lista 3
 
-[ ] A
-[x] B
-[ ] C
+Esto es `código`.
+ Nota
+Cuando escribas el código, ten cuidado de no escribir sin querer una letra con acento grave, como, por ejemplo, à. Esto sucede automáticamente cuando se pulsa el acento antes de una vocal. Para no cometer este error, pulsa la barra espaciadora después de la tecla de acento grave y, luego, escribe la vocal.
+
+``Todo esto es `código`.``
+Para marcar un bloque completo como código fuente, inserta una tabulación o cuatro espacios en blanco en cada línea. Si deseas sangrar más algunas líneas, solo tienes que añadir más tabulaciones o espacios.
+
+Para marcar un bloque completo como código fuente, inserta una tabulación o cuatro espacios en blanco en cada línea. Si deseas sangrar más algunas líneas, solo tienes que añadir más tabulaciones o espacios.
+
+Aquí todavía continúa el texto.
+  Esta es la primera línea del bloque de código.
+     La segunda línea tiene aún más sangría.
+  Esta es otra línea del bloque de código.
+Aquí vuelve a empezar el texto.
+
+```html
+<html>
+  <head>
+  </head>
+</html>
+```
+
+A continuación se muestra un [Link](https://ejemplo.com/ "Título opcional del enlace").
+
+<https://ejemplo.com>
+`https://ejemplo.com`
+
+![Esta es una imagen de ejemplo](https://ejemplo.com/imagen.jpg)
+
+[![Esta es una imagen de ejemplo](https://ejemplo.com/imagen.jpg)](https://ejemplo.com)
+
+|Columna 1|Columna 2|
+|--------|--------|
+|    A    |    B    |
+|    C    |    D    |
+
+Puedes colocar [^1] notas en el pie de página [^2] fácilmente.
+[^1]: Aquí encuentras el texto de la nota al pie de página.
+[^2]: **Las notas de pie de página** pueden *formatearse* también.
+Estas pueden ocupar varias líneas.
